@@ -11,6 +11,18 @@ Notebooks from my machine learning and deep learning courses.
 
 For finished deep learning work, see [CNN_CIFAR_10](https://github.com/Athaher-Sayem/CNN_CIFAR_10).
 
+## How it fits together
+
+```mermaid
+flowchart TD
+    D[Census data] --> S[Split into training and test]
+    S --> K[K-Nearest Neighbors]
+    S --> L[Logistic Regression]
+    K --> R[82% in KNN, 85% in ML_Midterm]
+    L --> Q[85%]
+    B[Always say 50K or less] --> Z[76%, the score to beat]
+```
+
 ## How good are these results?
 
 - 76% of the people in the data earn 50K or less. A model that always says "50K or less" is right 76% of the time, so 82% and 85% are smaller steps than they look.
